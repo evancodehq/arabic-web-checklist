@@ -1,0 +1,10 @@
+{
+  "name": "arabic-web-checklist",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A checklist and tested helpers for Arabic (RTL) websites, by Evan Code.",
+  "homepage": "https://evancode.dev",
+  "license": "MIT",
+  "type": "module",
+  "scripts": { "test": "node --test" }
+}
